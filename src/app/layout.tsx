@@ -41,10 +41,10 @@ export const metadata: Metadata = {
       "Jahit kebaya, baju mengajar & seragam, jas & kemeja, serta permak rapi dengan pengalaman puluhan tahun. Konsultasi langsung via WhatsApp.",
     images: [
       {
-        url: "https://www.djamiltailor.biz.id/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Djamil Busana Tailor — Penjahit Kebaya, Seragam, Jas & Permak di Depok",
+        url: "https://www.djamiltailor.biz.id/images/logo.jpg",
+        width: 1024,
+        height: 1024,
+        alt: "Logo Djamil Busana Tailor",
       },
     ],
   },
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     title: "Djamil Busana Tailor — Penjahit Presisi di Bojongsari, Depok",
     description:
       "Jahit kebaya, baju mengajar & seragam, jas & kemeja, serta permak rapi dengan pengalaman puluhan tahun.",
-    images: ["https://www.djamiltailor.biz.id/og-image.jpg"],
+    images: ["https://www.djamiltailor.biz.id/images/logo.jpg"],
   },
 };
 
