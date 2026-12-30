@@ -17,12 +17,12 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(BUSINESS.domain),
+  metadataBase: new URL("https://www.djamiltailor.biz.id"),
   title: "Djamil Busana Tailor — Penjahit Kebaya, Seragam, Jas & Permak Depok",
   description:
     "Penjahit berpengalaman di Pondok Petir, Bojongsari, Depok. Melayani jahit kebaya, baju mengajar & seragam, jas & kemeja, serta permak presisi. Buka setiap hari 08.00–21.00 WIB.",
   alternates: {
-    canonical: BUSINESS.domain,
+    canonical: "https://www.djamiltailor.biz.id/",
   },
   verification: {
     google: "j7Vv_6qIrZ3Bc2hcHssF2U4uqW130u-ayL9AB2d0nQs",
@@ -34,19 +34,26 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "id_ID",
-    url: BUSINESS.domain,
+    url: "https://www.djamiltailor.biz.id/",
     siteName: BUSINESS.name,
     title: "Djamil Busana Tailor — Penjahit Presisi di Bojongsari, Depok",
     description:
       "Jahit kebaya, baju mengajar & seragam, jas & kemeja, serta permak rapi dengan pengalaman puluhan tahun. Konsultasi langsung via WhatsApp.",
     images: [
       {
-        url: "/images/hero.webp",
+        url: "https://www.djamiltailor.biz.id/og-image.jpg",
         width: 1200,
-        height: 1500,
-        alt: "Djamil Busana Tailor — Penjahit di Pondok Petir, Depok",
+        height: 630,
+        alt: "Djamil Busana Tailor — Penjahit Kebaya, Seragam, Jas & Permak di Depok",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Djamil Busana Tailor — Penjahit Presisi di Bojongsari, Depok",
+    description:
+      "Jahit kebaya, baju mengajar & seragam, jas & kemeja, serta permak rapi dengan pengalaman puluhan tahun.",
+    images: ["https://www.djamiltailor.biz.id/og-image.jpg"],
   },
 };
 
