@@ -1,0 +1,68 @@
+import type { Metadata } from "next";
+import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
+import { BUSINESS } from "@/lib/business";
+import { JsonLd } from "@/components/JsonLd";
+import "./globals.css";
+
+const fraunces = Fraunces({
+  subsets: ["latin"],
+  variable: "--font-fraunces",
+  display: "swap",
+});
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-jakarta",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  metadataBase: new URL(BUSINESS.domain),
+  title: "Djamil Busana Tailor — Penjahit Kebaya, Seragam, Jas & Permak Depok",
+  description:
+    "Penjahit berpengalaman di Pondok Petir, Bojongsari, Depok. Melayani jahit kebaya, baju mengajar & seragam, jas & kemeja, serta permak presisi. Buka setiap hari 08.00–21.00 WIB.",
+  alternates: {
+    canonical: BUSINESS.domain,
+  },
+  icons: {
+    icon: "/images/logo.jpg",
+    apple: "/images/logo.jpg",
+  },
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    url: BUSINESS.domain,
+    siteName: BUSINESS.name,
+    title: "Djamil Busana Tailor — Penjahit Presisi di Bojongsari, Depok",
+    description:
+      "Jahit kebaya, baju mengajar & seragam, jas & kemeja, serta permak rapi dengan pengalaman puluhan tahun. Konsultasi langsung via WhatsApp.",
+    images: [
+      {
+        url: "/images/hero.webp",
+        width: 1200,
+        height: 1500,
+        alt: "Djamil Busana Tailor — Penjahit di Pondok Petir, Depok",
+      },
+    ],
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html
+      lang="id"
+      className={`${fraunces.variable} ${plusJakartaSans.variable} scroll-smooth`}
+    >
+      <head>
+        <JsonLd />
+      </head>
+      <body className="min-h-screen overflow-x-hidden bg-[#FAF8F4] font-sans text-[#1C1B19] antialiased selection:bg-[#7A5C38] selection:text-[#FAF8F4]">
+        {children}
+      </body>
+    </html>
+  );
+}
