@@ -138,7 +138,7 @@ export default function HomePage() {
                 {/* Foto setengah badan */}
                 <div className="relative h-full w-full overflow-hidden bg-[#EAE3D5]">
                   <Image
-                    src="/images/hero-owner.png"
+                    src="/images/hero-owner.webp"
                     alt="Owner Djamil Busana Tailor"
                     fill
                     priority

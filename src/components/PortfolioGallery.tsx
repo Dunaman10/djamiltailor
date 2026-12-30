@@ -30,7 +30,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     id: "kebaya-wisuda",
     title: "Kebaya Modern Wisuda",
     category: "Kebaya",
-    src: "/images/kebaya.jpg",
+    src: "/images/kebaya.webp",
     alt: "Hasil jahitan kebaya modern dengan potongan presisi di Djamil Busana Tailor",
     caption:
       "Potongan kebaya modern dengan garis leher rapi, nyaman dikenakan seharian untuk acara wisuda maupun lamaran.",
@@ -39,7 +39,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     id: "seragam-mengajar",
     title: "Baju Mengajar & Seragam Guru",
     category: "Seragam",
-    src: "/images/seragam.jpg",
+    src: "/images/seragam.webp",
     alt: "Hasil jahitan baju mengajar dan seragam guru",
     caption:
       "Seragam kerja dan baju mengajar dengan ukuran konsisten, jahitan kuat, dan sirkulasi udara yang nyaman.",
@@ -48,7 +48,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     id: "jas-formal",
     title: "Jas Formal & Kemeja Kerja",
     category: "Jas & Kemeja",
-    src: "/images/jas-kemeja.jpg",
+    src: "/images/jas-kemeja.webp",
     alt: "Hasil jahitan jas formal dan kemeja kerja",
     caption:
       "Struktur bahu tegak dengan jatuhan kain yang bersih untuk tampilan formal di kantor maupun acara resmi.",
@@ -57,7 +57,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     id: "permak-presisi",
     title: "Permak & Penyesuaian Ukuran",
     category: "Permak",
-    src: "/images/permak.jpg",
+    src: "/images/permak.webp",
     alt: "Hasil permak dan perbaikan pakaian yang rapi",
     caption:
       "Penyesuaian lingkar pinggang, panjang lengan, hingga penggantian resleting tanpa merusak karakter asli pakaian.",

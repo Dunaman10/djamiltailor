@@ -92,7 +92,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Metode pembayaran apa saja yang tersedia?",
     answer:
-      "Pembayaran dapat dilakukan secara tunai di tempat maupun melalui transfer bank. Untuk pesanan tertentu, uang muka (DP) dapat didiskusikan saat pengukuran.",
+      "Pembayaran dapat dilakukan secara tunai di tempat, QRIS, maupun melalui transfer bank. Untuk pesanan tertentu, uang muka (DP) dapat didiskusikan saat pengukuran.",
   },
   {
     question: "Apakah melayani pesanan seragam kelompok atau instansi?",
