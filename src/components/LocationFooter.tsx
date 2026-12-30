@@ -40,8 +40,6 @@ export function LocationFooter() {
                   href={getWhatsAppUrl(
                     "Halo Djamil Busana Tailor, saya ingin menanyakan lokasi dan jam buka."
                   )}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   className="tabular-nums underline decoration-[#FAF8F4]/30 underline-offset-4 hover:text-[#C8A97E]"
                 >
                   {BUSINESS.phoneDisplay}

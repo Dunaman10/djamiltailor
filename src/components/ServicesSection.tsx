@@ -56,8 +56,6 @@ export function ServicesSection() {
                 <div className="mt-6 border-t border-[#1C1B19]/10 pt-4">
                   <a
                     href={getWhatsAppUrl(service.whatsappMessage)}
-                    target="_blank"
-                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1C1B19] underline decoration-[#7A5C38]/50 underline-offset-4 transition-colors duration-150 hover:text-[#7A5C38] motion-reduce:transition-none"
                   >
                     <span>Konsultasi {service.category}</span>
