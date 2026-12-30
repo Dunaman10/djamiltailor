@@ -24,6 +24,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: BUSINESS.domain,
   },
+  verification: {
+    google: "j7Vv_6qIrZ3Bc2hcHssF2U4uqW130u-ayL9AB2d0nQs",
+  },
   icons: {
     icon: "/images/logo.jpg",
     apple: "/images/logo.jpg",
