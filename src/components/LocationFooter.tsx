@@ -87,7 +87,16 @@ export function LocationFooter() {
 
         <div className="mt-14 flex flex-col justify-between gap-4 border-t border-[#FAF8F4]/10 pt-6 text-xs text-[#FAF8F4]/60 sm:flex-row sm:items-center">
           <p>
-            &copy; 2026 {BUSINESS.name}.
+            &copy; 2026 {BUSINESS.name}. Dibuat oleh{" "}
+            <a
+              href="https://syarifhidayatullah.net"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-[#FAF8F4]/30 underline-offset-4 transition-colors hover:text-[#C8A97E]"
+            >
+              Syarif Hidayatullah
+            </a>
+            .
           </p>
           <p className="tabular-nums">
             Rating Google {BUSINESS.rating} &middot; {BUSINESS.openingHoursDisplay}
