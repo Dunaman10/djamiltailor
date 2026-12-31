@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { MessageCircle, Star, Clock, MapPin, Scissors, Ruler } from "lucide-react";
 import { BUSINESS, getWhatsAppUrl } from "@/lib/business";
+import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { ServicesSection } from "@/components/ServicesSection";
 import { PortfolioGallery } from "@/components/PortfolioGallery";
 import { ProcessSteps } from "@/components/ProcessSteps";
@@ -85,13 +86,14 @@ export default function HomePage() {
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-3.5">
-                <a
+                <WhatsAppLink
                   href={heroWaUrl}
+                  source="hero_cta"
                   className="inline-flex items-center gap-2 border border-[#1C1B19] bg-[#1C1B19] px-6 py-3.5 text-sm font-medium text-[#FAF8F4] transition-colors hover:border-[#7A5C38] hover:bg-[#7A5C38] motion-reduce:transition-none"
                 >
                   <MessageCircle className="h-4 w-4" />
                   <span>Konsultasi WhatsApp</span>
-                </a>
+                </WhatsAppLink>
 
                 <a
                   href="#portofolio"

@@ -1,5 +1,6 @@
 import { ArrowUpRight, Scissors, Shirt, Sparkles, Ruler } from "lucide-react";
 import { SERVICES, getWhatsAppUrl } from "@/lib/business";
+import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { Reveal } from "@/components/Reveal";
 
 const SERVICE_ICONS: Record<string, React.ReactNode> = {
@@ -54,13 +55,14 @@ export function ServicesSection() {
                 </div>
 
                 <div className="mt-6 border-t border-[#1C1B19]/10 pt-4">
-                  <a
+                  <WhatsAppLink
                     href={getWhatsAppUrl(service.whatsappMessage)}
+                    source={`service_${service.id}`}
                     className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1C1B19] underline decoration-[#7A5C38]/50 underline-offset-4 transition-colors duration-150 hover:text-[#7A5C38] motion-reduce:transition-none"
                   >
                     <span>Konsultasi {service.category}</span>
                     <ArrowUpRight className="h-4 w-4" strokeWidth={1.5} />
-                  </a>
+                  </WhatsAppLink>
                 </div>
               </article>
             </Reveal>

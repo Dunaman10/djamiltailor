@@ -1,5 +1,6 @@
 import { MapPin, Clock, Phone, Star, ExternalLink } from "lucide-react";
 import { BUSINESS, getWhatsAppUrl } from "@/lib/business";
+import { WhatsAppLink } from "@/components/WhatsAppLink";
 
 export function LocationFooter() {
   const mapEmbedUrl = `https://www.google.com/maps?q=${BUSINESS.coordinates.lat},${BUSINESS.coordinates.lng}&z=16&output=embed`;
@@ -36,14 +37,15 @@ export function LocationFooter() {
 
               <div className="flex items-center gap-3">
                 <Phone className="h-4 w-4 shrink-0 text-[#C8A97E]" />
-                <a
+                <WhatsAppLink
                   href={getWhatsAppUrl(
                     "Halo Djamil Busana Tailor, saya ingin menanyakan lokasi dan jam buka."
                   )}
+                  source="footer_phone"
                   className="tabular-nums underline decoration-[#FAF8F4]/30 underline-offset-4 hover:text-[#C8A97E]"
                 >
                   {BUSINESS.phoneDisplay}
-                </a>
+                </WhatsAppLink>
               </div>
             </div>
 

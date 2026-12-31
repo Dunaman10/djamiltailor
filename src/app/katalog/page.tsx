@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowLeft, MessageCircle } from "lucide-react";
 import { BUSINESS, getWhatsAppUrl } from "@/lib/business";
 import { KatalogGallery } from "@/components/KatalogGallery";
+import { WhatsAppLink } from "@/components/WhatsAppLink";
 
 export const metadata: Metadata = {
   title: "Katalog Jahitan | Djamil Busana Tailor",
@@ -82,17 +83,18 @@ export default function KatalogPage() {
               Buka setiap hari pukul {BUSINESS.openingHoursDisplay}.
             </p>
           </div>
-          <a
+          <WhatsAppLink
             href={getWhatsAppUrl(
               "Halo Djamil Busana Tailor, saya ingin konsultasi jahitan dari katalog.",
             )}
+            source="katalog_cta"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 border border-[#1C1B19] bg-[#1C1B19] px-5 py-3 text-xs font-medium uppercase tracking-wider text-[#FAF8F4] transition-colors duration-150 hover:border-[#7A5C38] hover:bg-[#7A5C38] motion-reduce:transition-none"
           >
             <MessageCircle className="h-4 w-4" strokeWidth={1.75} />
             <span>Konsultasi WhatsApp</span>
-          </a>
+          </WhatsAppLink>
         </div>
       </section>
     </main>

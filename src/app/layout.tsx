@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
 import { BUSINESS } from "@/lib/business";
 import { JsonLd } from "@/components/JsonLd";
+import { AnalyticsProvider } from "@/components/AnalyticsProvider";
 import "./globals.css";
 
 const fraunces = Fraunces({
@@ -71,6 +72,7 @@ export default function RootLayout({
         <JsonLd />
       </head>
       <body className="min-h-screen overflow-x-hidden bg-[#FAF8F4] font-sans text-[#1C1B19] antialiased selection:bg-[#7A5C38] selection:text-[#FAF8F4]">
+        <AnalyticsProvider />
         {children}
       </body>
     </html>

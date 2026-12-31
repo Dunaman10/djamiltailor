@@ -1,5 +1,6 @@
 import { MessageCircle } from "lucide-react";
 import { BUSINESS, getWhatsAppUrl } from "@/lib/business";
+import { WhatsAppLink } from "@/components/WhatsAppLink";
 
 export function MobileStickyCTA() {
   const waUrl = getWhatsAppUrl(
@@ -18,13 +19,14 @@ export function MobileStickyCTA() {
           </p>
         </div>
 
-        <a
+        <WhatsAppLink
           href={waUrl}
+          source="mobile_sticky_cta"
           className="inline-flex shrink-0 items-center gap-2 border border-[#1C1B19] bg-[#1C1B19] px-4 py-2.5 text-xs font-medium text-[#FAF8F4] transition-colors hover:border-[#7A5C38] hover:bg-[#7A5C38] motion-reduce:transition-none"
         >
           <MessageCircle className="h-4 w-4" />
           <span>Chat WhatsApp</span>
-        </a>
+        </WhatsAppLink>
       </div>
     </div>
   );
