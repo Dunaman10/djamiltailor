@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import { ImageIcon, X } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
@@ -81,6 +81,10 @@ const CATALOG_SLOTS: CatalogSlot[] = [
 
 export function KatalogGallery() {
   const [selectedSlot, setSelectedSlot] = useState<CatalogSlot | null>(null);
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }, []);
 
   return (
     <>
