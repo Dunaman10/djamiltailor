@@ -97,27 +97,35 @@ export function KatalogGallery() {
             type="button"
             onClick={() => setSelectedSlot(slot)}
             aria-label={slot.alt ?? `Lihat detail ${slot.id}`}
-            style={{ transitionDelay: isVisible ? `${index * 90}ms` : "0ms" }}
-            className={`group relative h-full w-full overflow-hidden border border-[#1C1B19]/15 bg-[#F1ECE3] p-1 text-left transition-[transform,opacity,border-color] duration-700 ease-out hover:border-[#7A5C38] sm:p-1.5 motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none ${slot.spanClass} ${
-              isVisible
-                ? "translate-y-0 opacity-100"
-                : "translate-y-6 opacity-0"
-            }`}
+            className={`group relative h-full w-full overflow-hidden border border-[#1C1B19]/15 bg-[#F1ECE3] p-1 text-left transition-colors duration-200 hover:border-[#7A5C38] sm:p-1.5 motion-reduce:transition-none ${slot.spanClass}`}
           >
-            <div className="relative flex h-full w-full items-center justify-center overflow-hidden bg-[#E5DEC9]/70">
+            <div
+              className={`relative flex h-full w-full items-center justify-center overflow-hidden bg-[#E5DEC9]/70 ${
+                !isVisible ? "animate-pulse" : ""
+              }`}
+            >
               {slot.src ? (
-                <Image
-                  src={slot.src}
-                  alt={slot.alt ?? "Hasil jahitan Djamil Busana Tailor"}
-                  fill
-                  quality={80}
-                  sizes={
-                    slot.spanClass.includes("col-span-2")
-                      ? "(max-width: 768px) 66vw, 640px"
-                      : "(max-width: 768px) 33vw, 320px"
-                  }
-                  className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
-                />
+                <div
+                  style={{ transitionDelay: isVisible ? `${index * 90}ms` : "0ms" }}
+                  className={`relative h-full w-full transition-[transform,opacity] duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none ${
+                    isVisible
+                      ? "translate-y-0 opacity-100"
+                      : "translate-y-6 opacity-0"
+                  }`}
+                >
+                  <Image
+                    src={slot.src}
+                    alt={slot.alt ?? "Hasil jahitan Djamil Busana Tailor"}
+                    fill
+                    quality={80}
+                    sizes={
+                      slot.spanClass.includes("col-span-2")
+                        ? "(max-width: 768px) 66vw, 640px"
+                        : "(max-width: 768px) 33vw, 320px"
+                    }
+                    className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                  />
+                </div>
               ) : (
                 <ImageIcon
                   className="h-5 w-5 text-[#7A5C38]/40 transition-transform duration-300 group-hover:scale-110 sm:h-6 sm:w-6 motion-reduce:transition-none"
