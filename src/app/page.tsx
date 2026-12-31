@@ -75,7 +75,7 @@ export default function HomePage() {
                 Pondok Petir, Bojongsari &middot; Berpengalaman Puluhan Tahun
               </p>
 
-              <h1 className="mt-4 font-serif text-4xl font-semibold leading-[1.12] tracking-tight text-[#1C1B19] sm:text-5xl lg:text-[3.4rem]">
+              <h1 className="mt-4 font-serif text-3xl font-semibold leading-[1.15] tracking-tight text-[#1C1B19] sm:text-5xl lg:text-[3.4rem]">
                 Jahitan Presisi untuk Kebaya, Seragam, dan Kemeja Anda
               </h1>
 
