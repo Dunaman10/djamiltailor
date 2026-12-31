@@ -33,7 +33,7 @@ export function JsonLd() {
           "Sunday",
         ],
         opens: "08:00",
-        closes: "21:00",
+        closes: "23:00",
       },
     ],
     aggregateRating: {

@@ -1,7 +1,7 @@
 export interface ServiceItem {
   id: string;
   name: string;
-  category: "Kebaya" | "Seragam" | "Jas & Kemeja" | "Permak";
+  category: "Kebaya" | "Seragam" | "Kemeja" | "Permak";
   description: string;
   whatsappMessage: string;
 }
@@ -23,8 +23,8 @@ export const BUSINESS = {
     lat: -6.363524,
     lng: 106.7278034,
   },
-  openingHours: "08:00-21:00",
-  openingHoursDisplay: "08.00–21.00 WIB",
+  openingHours: "08:00-23:00",
+  openingHoursDisplay: "08.00–23.00 WIB",
   placeId: "ChIJ65EMn2DvaS4ReVv1C-3WyIY",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Djamil+Busana+Tailor&query_place_id=ChIJ65EMn2DvaS4ReVv1C-3WyIY",
@@ -59,13 +59,13 @@ export const SERVICES: ServiceItem[] = [
       "Halo Djamil Busana Tailor, saya ingin tanya mengenai jahit baju mengajar / seragam.",
   },
   {
-    id: "jas-kemeja",
-    name: "Jas & Kemeja",
-    category: "Jas & Kemeja",
+    id: "kemeja",
+    name: "Kemeja Kerja & Sehari-hari",
+    category: "Kemeja",
     description:
-      "Pembuatan jas formal, blazer, dan kemeja harian atau kerja dengan struktur bahu yang tegak dan jahitan halus.",
+      "Pembuatan kemeja kerja dan kemeja sehari-hari dengan potongan bahu yang pas, nyaman, dan jahitan halus.",
     whatsappMessage:
-      "Halo Djamil Busana Tailor, saya ingin konsultasi jahit jas / kemeja.",
+      "Halo Djamil Busana Tailor, saya ingin konsultasi jahit kemeja.",
   },
   {
     id: "permak-perbaikan",
@@ -87,7 +87,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Berapa lama estimasi pengerjaan jahitan?",
     answer:
-      "Estimasi pengerjaan bergantung pada jenis pakaian dan antrean, umumnya sekitar 3–7 hari kerja untuk permak atau kemeja, dan 1–2 minggu untuk kebaya atau jas.",
+      "Estimasi pengerjaan bergantung pada jenis pakaian dan antrean, umumnya sekitar 3–7 hari kerja untuk permak atau kemeja, dan 1–2 minggu untuk kebaya.",
   },
   {
     question: "Metode pembayaran apa saja yang tersedia?",

@@ -75,7 +75,7 @@ export default function HomePage() {
               </p>
 
               <h1 className="mt-4 font-serif text-4xl font-semibold leading-[1.12] tracking-tight text-[#1C1B19] sm:text-5xl lg:text-[3.4rem]">
-                Jahitan Presisi untuk Kebaya, Seragam, dan Jas Anda
+                Jahitan Presisi untuk Kebaya, Seragam, dan Kemeja Anda
               </h1>
 
               <p className="mt-5 max-w-xl text-base leading-relaxed text-[#5C5852] sm:text-lg">

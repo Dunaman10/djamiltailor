@@ -2,10 +2,11 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { X } from "lucide-react";
+import Link from "next/link";
+import { ArrowUpRight, X } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 
-type Category = "Semua" | "Kebaya" | "Seragam" | "Jas & Kemeja" | "Permak";
+type Category = "Semua" | "Kebaya" | "Seragam" | "Kemeja" | "Permak";
 
 interface PortfolioItem {
   id: string;
@@ -21,7 +22,7 @@ const CATEGORIES: Category[] = [
   "Semua",
   "Kebaya",
   "Seragam",
-  "Jas & Kemeja",
+  "Kemeja",
   "Permak",
 ];
 
@@ -45,13 +46,13 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
       "Seragam kerja dan baju mengajar dengan ukuran konsisten, jahitan kuat, dan sirkulasi udara yang nyaman.",
   },
   {
-    id: "jas-formal",
-    title: "Jas Formal & Kemeja Kerja",
-    category: "Jas & Kemeja",
-    src: "/images/jas-kemeja.webp",
-    alt: "Hasil jahitan jas formal dan kemeja kerja",
+    id: "kemeja-kerja",
+    title: "Kemeja Kerja & Sehari-hari",
+    category: "Kemeja",
+    src: "/images/kemeja-kerja.jpg",
+    alt: "Hasil jahitan kemeja kerja dan sehari-hari",
     caption:
-      "Struktur bahu tegak dengan jatuhan kain yang bersih untuk tampilan formal di kantor maupun acara resmi.",
+      "Potongan bahu rapi dengan jatuhan kain yang nyaman untuk aktivitas kerja di kantor maupun pakaian sehari-hari.",
   },
   {
     id: "permak-presisi",
@@ -65,13 +66,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
 ];
 
 export function PortfolioGallery() {
-  const [activeCategory, setActiveCategory] = useState<Category>("Semua");
   const [selectedItem, setSelectedItem] = useState<PortfolioItem | null>(null);
-
-  const filteredItems =
-    activeCategory === "Semua"
-      ? PORTFOLIO_ITEMS
-      : PORTFOLIO_ITEMS.filter((item) => item.category === activeCategory);
 
   return (
     <section
@@ -90,36 +85,18 @@ export function PortfolioGallery() {
               </h2>
             </div>
 
-            <div
-              role="tablist"
-              aria-label="Filter kategori portofolio"
-              className="flex flex-wrap gap-2"
+            <Link
+              href="/katalog"
+              className="inline-flex w-fit items-center gap-2 self-start border border-[#1C1B19] bg-[#1C1B19] px-5 py-2.5 text-xs font-medium uppercase tracking-wider text-[#FAF8F4] transition-colors duration-150 hover:border-[#7A5C38] hover:bg-[#7A5C38] md:self-auto motion-reduce:transition-none"
             >
-              {CATEGORIES.map((category) => {
-                const isActive = activeCategory === category;
-                return (
-                  <button
-                    key={category}
-                    type="button"
-                    role="tab"
-                    aria-selected={isActive}
-                    onClick={() => setActiveCategory(category)}
-                    className={`border px-3.5 py-1.5 text-xs font-medium transition-colors duration-150 motion-reduce:transition-none ${
-                      isActive
-                        ? "border-[#1C1B19] bg-[#1C1B19] text-[#FAF8F4]"
-                        : "border-[#1C1B19]/15 bg-[#FAF8F4] text-[#5C5852] hover:border-[#7A5C38] hover:text-[#1C1B19]"
-                    }`}
-                  >
-                    {category}
-                  </button>
-                );
-              })}
-            </div>
+              <span>Lihat Katalog</span>
+              <ArrowUpRight className="h-4 w-4" strokeWidth={1.75} />
+            </Link>
           </div>
         </Reveal>
 
         <div className="mt-10 grid gap-6 sm:grid-cols-2">
-          {filteredItems.map((item) => (
+          {PORTFOLIO_ITEMS.map((item) => (
             <button
               key={item.id}
               type="button"

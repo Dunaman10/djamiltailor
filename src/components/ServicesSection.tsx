@@ -5,7 +5,7 @@ import { Reveal } from "@/components/Reveal";
 const SERVICE_ICONS: Record<string, React.ReactNode> = {
   "jahit-kebaya": <Sparkles className="h-5 w-5 text-[#7A5C38]" strokeWidth={1.5} />,
   "baju-mengajar-seragam": <Shirt className="h-5 w-5 text-[#7A5C38]" strokeWidth={1.5} />,
-  "jas-kemeja": <Ruler className="h-5 w-5 text-[#7A5C38]" strokeWidth={1.5} />,
+  "kemeja": <Ruler className="h-5 w-5 text-[#7A5C38]" strokeWidth={1.5} />,
   "permak-perbaikan": <Scissors className="h-5 w-5 text-[#7A5C38]" strokeWidth={1.5} />,
 };
 

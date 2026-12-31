@@ -18,9 +18,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.djamiltailor.biz.id"),
-  title: "Djamil Busana Tailor — Penjahit Kebaya, Seragam, Jas & Permak Depok",
+  title: "Djamil Busana Tailor | Penjahit Kebaya, Seragam, Kemeja & Permak Depok",
   description:
-    "Penjahit berpengalaman di Pondok Petir, Bojongsari, Depok. Melayani jahit kebaya, baju mengajar & seragam, jas & kemeja, serta permak presisi. Buka setiap hari 08.00–21.00 WIB.",
+    "Penjahit berpengalaman di Pondok Petir, Bojongsari, Depok. Melayani jahit kebaya, baju mengajar & seragam, kemeja kerja & sehari-hari, serta permak presisi. Buka setiap hari 08.00–23.00 WIB.",
   alternates: {
     canonical: "https://www.djamiltailor.biz.id/",
   },
@@ -36,9 +36,9 @@ export const metadata: Metadata = {
     locale: "id_ID",
     url: "https://www.djamiltailor.biz.id/",
     siteName: BUSINESS.name,
-    title: "Djamil Busana Tailor — Penjahit Presisi di Bojongsari, Depok",
+    title: "Djamil Busana Tailor | Penjahit Presisi di Bojongsari, Depok",
     description:
-      "Jahit kebaya, baju mengajar & seragam, jas & kemeja, serta permak rapi dengan pengalaman puluhan tahun. Konsultasi langsung via WhatsApp.",
+      "Jahit kebaya, baju mengajar & seragam, kemeja kerja & sehari-hari, serta permak rapi dengan pengalaman puluhan tahun. Konsultasi langsung via WhatsApp.",
     images: [
       {
         url: "https://www.djamiltailor.biz.id/images/logo.jpg",
@@ -50,9 +50,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Djamil Busana Tailor — Penjahit Presisi di Bojongsari, Depok",
+    title: "Djamil Busana Tailor | Penjahit Presisi di Bojongsari, Depok",
     description:
-      "Jahit kebaya, baju mengajar & seragam, jas & kemeja, serta permak rapi dengan pengalaman puluhan tahun.",
+      "Jahit kebaya, baju mengajar & seragam, kemeja kerja & sehari-hari, serta permak rapi dengan pengalaman puluhan tahun.",
     images: ["https://www.djamiltailor.biz.id/images/logo.jpg"],
   },
 };
