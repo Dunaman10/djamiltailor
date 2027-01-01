@@ -19,9 +19,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.djamiltailor.biz.id"),
-  title: "Djamil Busana Tailor | Penjahit Kebaya, Seragam, Kemeja & Permak Depok",
+  title: "Djamil Busana Tailor | Penjahit Kebaya & Kemeja Depok",
   description:
-    "Penjahit berpengalaman di Pondok Petir, Bojongsari, Depok. Melayani jahit kebaya, baju mengajar & seragam, kemeja kerja & sehari-hari, serta permak presisi. Buka setiap hari 08.00–23.00 WIB.",
+    "Penjahit berpengalaman di Bojongsari, Depok. Melayani jahit kebaya, seragam, kemeja kerja, dan permak presisi. Buka setiap hari 08.00–23.00 WIB.",
   alternates: {
     canonical: "https://www.djamiltailor.biz.id/",
   },
