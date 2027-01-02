@@ -3,7 +3,7 @@ import { BUSINESS, getWhatsAppUrl } from "@/lib/business";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 
 export function LocationFooter() {
-  const mapEmbedUrl = `https://www.google.com/maps?q=${BUSINESS.coordinates.lat},${BUSINESS.coordinates.lng}&z=16&output=embed`;
+  const mapEmbedUrl = `https://maps.google.com/maps?q=${BUSINESS.coordinates.lat},${BUSINESS.coordinates.lng}&t=&z=16&ie=UTF8&iwloc=&output=embed`;
 
   return (
     <footer

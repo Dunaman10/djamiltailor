@@ -5,6 +5,7 @@ import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { ServicesSection } from "@/components/ServicesSection";
 import { PortfolioGallery } from "@/components/PortfolioGallery";
 import { ProcessSteps } from "@/components/ProcessSteps";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { LocationFooter } from "@/components/LocationFooter";
 import { MobileStickyCTA } from "@/components/MobileStickyCTA";
@@ -207,6 +208,7 @@ export default function HomePage() {
         <ServicesSection />
         <PortfolioGallery />
         <ProcessSteps />
+        <ReviewsSection />
         <FAQAccordion />
       </main>
 

@@ -11,6 +11,34 @@ export interface FaqItem {
   answer: string;
 }
 
+export interface ManualReviewItem {
+  authorName: string;
+  rating: number;
+  relativeTime: string;
+  text: string;
+}
+
+export const MANUAL_REVIEWS: ManualReviewItem[] = [
+  {
+    authorName: "sely shelvia",
+    rating: 5,
+    relativeTime: "Diedit 2 tahun lalu",
+    text: "Ini tempat langganan aku utk menjahit kebaya dan pernah menjahit baju untuk mengajar. selalu pas utk ukuran dan biayanya jg worth it. aku udh rekomendasiin bbrpa org dan cocok jg.. kyknya utk mnjahit baju model gmn aja bisa...",
+  },
+  {
+    authorName: "Yosep ahmad yani",
+    rating: 5,
+    relativeTime: "4 tahun lalu",
+    text: "Orangnya baik selalu di sediain kopi mantap deh pokonya",
+  },
+  {
+    authorName: "Diah ayu wiranti",
+    rating: 5,
+    relativeTime: "setahun lalu",
+    text: "Ownernya ramah....dan byk pengalaman",
+  },
+];
+
 export const BUSINESS = {
   name: "Djamil Busana Tailor",
   domain: "https://djamiltailor.biz.id",
